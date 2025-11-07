@@ -28,8 +28,6 @@
     </div>
     <!-- * loader -->
 
-
-
     <!-- App Capsule -->
     <div id="appCapsule">
         @yield('content')

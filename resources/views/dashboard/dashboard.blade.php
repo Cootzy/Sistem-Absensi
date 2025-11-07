@@ -72,7 +72,7 @@
                                     </div>
                                     <div class="presencedetail">
                                         <h4 class="presencetitle">Masuk</h4>
-                                        <span>07:00</span>
+                                        <span>09:00</span>
                                     </div>
                                 </div>
                             </div>
@@ -87,7 +87,7 @@
                                     </div>
                                     <div class="presencedetail">
                                         <h4 class="presencetitle">Pulang</h4>
-                                        <span>12:00</span>
+                                        <span>17:00</span>
                                     </div>
                                 </div>
                             </div>
